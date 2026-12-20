@@ -71,7 +71,7 @@ class Address(BaseModel):
 
     # Custom validator for pincode
     @field_validator("pincode")
-    @classmethod
+    @classmethod    # decoder use for define a method 
     def validate_pincode(cls, value):
 
         # Check whether pincode contains only digits
@@ -215,8 +215,9 @@ class Patient(BaseModel):
         return self
 
     # --------------------------------------------------------
-    # COMPUTED FIELD
-    # --------------------------------------------------------
+    # COMPUTED FIELD - value is not provieded by user, it is calculated automatically
+    
+    # @property in Python is used to create a computed field (calculated attribute) inside a class.---------------------------------------------------
 
     # BMI = Weight in kg / (Height in metres)^2
     # This field is calculated automatically.
@@ -341,4 +342,5 @@ except Exception as error:
     # If validation fails, display the error.
     print("\nVALIDATION ERROR")
     print(error)
+
 

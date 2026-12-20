@@ -1,4 +1,4 @@
-﻿
+
 from fastapi import FastAPI, Path , HTTPException,Query
 import json
 
@@ -36,7 +36,7 @@ def view_patient(
     patient_id: str = Path(
         ...,
         description="The ID of the patient to retrieve",
-        example="P001"
+        examples=["P001"]
     )
 ):
     data = load_data()
