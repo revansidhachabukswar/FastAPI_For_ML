@@ -1,0 +1,11 @@
+# virtual environments (never upload these)
+venv/
+.venv/
+myenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# private data file (keep patients.example.json for sharing)
+data/patients.json

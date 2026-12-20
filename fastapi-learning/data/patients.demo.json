@@ -1,0 +1,7 @@
+﻿{
+  "P001": {"name": "Patient One", "city": "Example City", "age": 25, "gender": "unspecified", "height": 1.70, "weight": 80.0, "bmi": 27.68, "verdict": "Overweight"},
+  "P002": {"name": "Patient Two", "city": "Example City", "age": 23, "gender": "unspecified", "height": 1.60, "weight": 50.0, "bmi": 19.53, "verdict": "Normal"},
+  "P003": {"name": "Patient Three", "city": "Example City", "age": 30, "gender": "unspecified", "height": 1.75, "weight": 95.0, "bmi": 31.02, "verdict": "Obese"},
+  "P004": {"name": "Patient Four", "city": "Example City", "age": 21, "gender": "unspecified", "height": 1.65, "weight": 45.0, "bmi": 16.53, "verdict": "Underweight"},
+  "P005": {"name": "Patient Five", "city": "Example City", "age": 28, "gender": "unspecified", "height": 1.80, "weight": 85.0, "bmi": 26.23, "verdict": "Overweight"}
+}
